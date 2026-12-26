@@ -33,6 +33,17 @@ for (const [name, config] of Object.entries({ base, browser, node, vue })) {
   })
 }
 
+test('the looser rules hold in tests only', async () => {
+  assert.deepEqual(await lint(vue, 'doubles.test.ts'), [])
+  assert.deepEqual(await lint(vue, 'doubles.ts'), [
+    '@typescript-eslint/no-explicit-any',
+    '@typescript-eslint/no-unsafe-member-access',
+    '@typescript-eslint/no-unsafe-return',
+    'vue/one-component-per-file',
+    'vue/require-prop-types'
+  ])
+})
+
 test('vue accepts a clean component', async () => {
   assert.deepEqual(await lint(vue, 'Clean.vue'), [])
 })

@@ -29,6 +29,9 @@ export default [
 Many rules read types, so every TypeScript file that is linted must be included in a `tsconfig.json`.
 JavaScript files and `eslint.config.ts` are exempt: they are linted without those rules.
 
+Test files, named `*.test.ts` or `*.spec.ts`, have looser rules: mocks may be untyped and components may be
+stubbed in place. An unused parameter is accepted when its name starts with `_`.
+
 Run ESLint from the folder of the project: import aliases are read from the `tsconfig.json` there.
 
 To use different configurations in one project, limit each to its files:
