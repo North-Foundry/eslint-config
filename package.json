@@ -1,0 +1,61 @@
+{
+  "name": "@north-foundry/eslint-config",
+  "version": "0.1.0",
+  "description": "Shared ESLint configurations for North Foundry projects",
+  "license": "MIT",
+  "author": "North Foundry",
+  "homepage": "https://github.com/North-Foundry/eslint-config#readme",
+  "bugs": "https://github.com/North-Foundry/eslint-config/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/North-Foundry/eslint-config.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check-types": "tsc",
+    "lint": "yarn build && eslint .",
+    "prepack": "yarn build",
+    "test": "yarn build && node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.1.1",
+    "eslint-import-resolver-typescript": "^4.4.6",
+    "eslint-plugin-import-x": "^4.20.4",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^17.15.1",
+    "typescript-eslint": "^8.77.0",
+    "vue-eslint-parser": "^10.5.1"
+  },
+  "peerDependencies": {
+    "eslint": "^10.0.0",
+    "typescript": ">=5.8.0 <6.1.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.8",
+    "@types/node": "^22.20.8",
+    "@vue/tsconfig": "^0.9.1",
+    "eslint": "^10.17.0",
+    "jiti": "^2.7.0",
+    "typescript": "^6.0.3",
+    "vue": "^3.5.48"
+  },
+  "packageManager": "yarn@4.19.0"
+}

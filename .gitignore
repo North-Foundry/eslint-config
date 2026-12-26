@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# build output
+dist/
+coverage/
+*.tgz
+*.tsbuildinfo
+.eslintcache
+
+# local env
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+
+# tooling and editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.claude/
