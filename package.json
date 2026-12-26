@@ -1,6 +1,6 @@
 {
   "name": "@north-foundry/eslint-config",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Shared ESLint configurations for North Foundry projects",
   "license": "MIT",
   "author": "North Foundry",
