@@ -10,7 +10,7 @@ export const node: Linter.Config[] = [
     name: 'north-foundry/node',
     languageOptions: { globals: globals.node },
     rules: {
-      // Node needs `./file.ts` when it runs TypeScript itself, `./file.js` after a build, and neither
+      // Off: Node needs `./file.ts` when it runs TypeScript itself, `./file.js` after a build, and neither
       // behind a bundler. TypeScript already checks which one is right for the project.
       'import-x/extensions': 'off'
     }

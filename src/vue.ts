@@ -17,8 +17,13 @@ export const vue = [
       parserOptions: { extraFileExtensions: ['.vue'] }
     },
     rules: {
+      // Off: a one-word name such as `Login.vue` is clear enough, as templates write components in PascalCase.
       'vue/multi-word-component-names': 'off',
+
+      // Off: short content may stay on the line of its element: `<p>{{ name }}</p>`.
       'vue/singleline-html-element-content-newline': 'off',
+
+      // Off: TypeScript already makes an optional prop `undefined` when it is missing.
       'vue/require-default-prop': 'off'
     }
   },
@@ -35,8 +40,10 @@ export const vue = [
     name: 'north-foundry/vue-tests',
     files: TEST_FILES,
     rules: {
-      // Component stubs are declared next to the tests that use them.
+      // Off: small stubs that replace the real components are declared next to the tests that use them.
       'vue/one-component-per-file': 'off',
+
+      // Off: a stub only passes its props on, so listing their names is enough: `props: ['label']`.
       'vue/require-prop-types': 'off'
     }
   }
