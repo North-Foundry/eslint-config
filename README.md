@@ -1,5 +1,9 @@
 # @north-foundry/eslint-config
 
+[![npm version](https://img.shields.io/npm/v/@north-foundry/eslint-config)](https://www.npmjs.com/package/@north-foundry/eslint-config)
+[![CI status](https://github.com/North-Foundry/eslint-config/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/North-Foundry/eslint-config/actions/workflows/ci.yml)
+[![MIT license](https://img.shields.io/npm/l/@north-foundry/eslint-config)](https://github.com/North-Foundry/eslint-config/blob/main/LICENSE)
+
 Shared ESLint configurations for North Foundry projects.
 
 Needs ESLint 10 and TypeScript below 6.1, the newest that `typescript-eslint` supports.
